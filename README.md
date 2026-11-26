@@ -22,8 +22,8 @@ The script does not touch SSH or the firewall. Keep your current SSH session ope
 **SSH:** in `/etc/ssh/sshd_config`, set:
 
 ```
-PermitRootLogin no   # root: key only
-PasswordAuthentication no          # other users: password allowed
+PermitRootLogin no                  # root: key only
+PasswordAuthentication yes          # other users: password allowed
 PubkeyAuthentication yes            # key login on
 ```
 
